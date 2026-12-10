@@ -1,0 +1,1 @@
+# google-hotels-scraper-assets
